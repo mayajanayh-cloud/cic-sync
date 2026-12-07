@@ -1,5 +1,4 @@
 """Daily website sync for the CIC Command Center.
-
 Reads pageviews, top posts and search terms from the WordPress.com (Jetpack)
 Stats API and writes them to data/website.json. Standard library only.
 The access token comes from the WPCOM_TOKEN secret and is never printed.
@@ -10,11 +9,13 @@ import os
 import urllib.error
 import urllib.parse
 import urllib.request
+import zoneinfo
 
 TOKEN = os.environ["WPCOM_TOKEN"]
 SITE = os.environ.get("WPCOM_SITE", "corporateincolorblog.com")
 BASE = f"https://public-api.wordpress.com/rest/v1.1/sites/{SITE}/stats"
 OUT = "data/website.json"
+CT = zoneinfo.ZoneInfo("America/Chicago")  # the site reports days in your time zone
 DAYS = 400  # about 13 months, enough for the monthly view
 
 
@@ -64,7 +65,8 @@ def summary_of(res, key):
 
 def main():
     os.makedirs("data", exist_ok=True)
-    today = dt.date.today()
+    # End on yesterday (Central) so the series never includes a day that is still in progress.
+    today = dt.datetime.now(CT).date() - dt.timedelta(days=1)
 
     start, daily = daily_views(today)
     if not daily:
