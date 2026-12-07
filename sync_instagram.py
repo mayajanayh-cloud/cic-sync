@@ -1,10 +1,12 @@
 """Daily Instagram sync for the CIC Command Center.
 
 Reads your account and post numbers from Meta's Graph API and writes them to
-data/instagram.json. Uses only the Python standard library.
+data/instagram.json, plus tiny post thumbnails to data/thumbs.json (needs Pillow).
 The access token comes from the IG_TOKEN secret and is never printed.
 """
+import base64
 import datetime as dt
+import io
 import json
 import os
 import urllib.error
@@ -16,6 +18,22 @@ USERNAME = os.environ.get("IG_USERNAME", "corporateincolor").lower()
 BASE = "https://graph.facebook.com/" + os.environ.get("GRAPH_VERSION", "v23.0")
 OUT = "data/instagram.json"
 HISTORY = "data/followers_history.json"
+THUMBS = "data/thumbs.json"
+
+
+def make_thumb(url):
+    """Download a post image and shrink it to a 96px square JPEG data URI."""
+    from PIL import Image
+    with urllib.request.urlopen(url, timeout=30) as r:
+        raw = r.read()
+    im = Image.open(io.BytesIO(raw)).convert("RGB")
+    w, h = im.size
+    s = min(w, h)
+    left, top = (w - s) // 2, (h - s) // 3
+    im = im.crop((left, top, left + s, top + s)).resize((96, 96), Image.LANCZOS)
+    buf = io.BytesIO()
+    im.save(buf, "JPEG", quality=60, optimize=True)
+    return "data:image/jpeg;base64," + base64.b64encode(buf.getvalue()).decode()
 
 
 def get(path, **params):
@@ -41,7 +59,7 @@ def load(path, default):
 
 def insight_values(media_id):
     """Ask for the full set of metrics, then fall back to fewer if Meta refuses."""
-    for metrics in ("views,reach,saved,shares,likes,comments", "views,reach,saved,shares", "views,reach"):
+    for metrics in ("views,reach,saved,shares,likes,comments,follows", "views,reach,saved,shares,likes,comments", "views,reach,saved,shares", "views,reach"):
         res = get(f"{media_id}/insights", metric=metrics)
         if res and "data" in res:
             return {m["name"]: (m["values"][0]["value"] if m.get("values") else 0) for m in res["data"]}
@@ -76,12 +94,30 @@ def main():
             kind = "carousel"
         posts.append({
             "id": m["id"], "platform": "instagram", "format": kind,
-            "date": m["timestamp"][:10], "caption": (m.get("caption") or "").strip().replace("\n", " ")[:200],
+            "date": m["timestamp"][:10], "ts": m["timestamp"], "caption": (m.get("caption") or "").strip().replace("\n", " ")[:200],
             "views": ins.get("views", 0), "likes": ins.get("likes", m.get("like_count", 0)),
             "comments": ins.get("comments", m.get("comments_count", 0)),
-            "shares": ins.get("shares", 0), "saves": ins.get("saved", 0),
+            "shares": ins.get("shares", 0), "saves": ins.get("saved", 0), "follows": ins.get("follows"),
             "link": m.get("permalink", ""), "image": "",
         })
+
+    # Thumbnails: reuse ones already saved, fetch only new posts.
+    old = load(THUMBS, {})
+    thumbs, fresh = {}, 0
+    for m in media:
+        if m["id"] in old:
+            thumbs[m["id"]] = old[m["id"]]
+            continue
+        url = m.get("thumbnail_url") or m.get("media_url")
+        if not url:
+            continue
+        try:
+            thumbs[m["id"]] = make_thumb(url)
+            fresh += 1
+        except Exception as e:
+            print(f"No thumbnail for {m['id']}: {type(e).__name__}")
+    json.dump(thumbs, open(THUMBS, "w"), separators=(",", ":"))
+    print(f"Thumbnails: {len(thumbs)} saved ({fresh} new), {sum(len(v) for v in thumbs.values()) // 1024} KB")
 
     # Views per week for the last 8 weeks (7-day windows ending today).
     weeks = []
@@ -97,9 +133,20 @@ def main():
             pass
         weeks.append([end.date().isoformat(), value])
 
+    # New followers per day for the last 28 days (Instagram's follower_count metric).
+    newf = []
+    try:
+        end = dt.datetime.combine(today, dt.time(0, 0), tzinfo=dt.timezone.utc)
+        res = get(f"{ig}/insights", metric="follower_count", period="day",
+                  since=int((end - dt.timedelta(days=28)).timestamp()), until=int(end.timestamp()))
+        for v in res["data"][0]["values"]:
+            newf.append([v["end_time"][:10], v["value"]])
+    except Exception as e:
+        print("No daily new-follower numbers:", type(e).__name__)
+
     json.dump({
         "asOf": today.isoformat(), "username": prof.get("username"),
-        "followers": hist, "views": weeks, "posts": posts,
+        "followers": hist, "views": weeks, "posts": posts, "newFollowers": newf,
     }, open(OUT, "w"), indent=1)
     print(f"Saved {len(posts)} posts, {len(hist)} follower snapshots, "
           f"{sum(1 for w in weeks if w[1] is not None)}/8 weekly view totals.")
