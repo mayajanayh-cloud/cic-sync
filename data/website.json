@@ -1,9 +1,8 @@
 {
- "asOf": "2026-12-05",
+ "asOf": "2026-12-06",
  "site": "corporateincolorblog.com",
- "start": "2025-11-01",
+ "start": "2025-11-02",
  "daily": [
-  25,
   46,
   24,
   56,
@@ -402,7 +401,8 @@
   27,
   40,
   13,
-  30
+  30,
+  31
  ],
  "top": [
   {
@@ -413,37 +413,32 @@
   {
    "title": "Corporate In Color\u2014Workwear and Career Advice",
    "url": "https://corporateincolorblog.com/",
-   "views": 369
+   "views": 374
   },
   {
    "title": "How to Style Pink Pants in Winter",
    "url": "https://corporateincolorblog.com/how-to-wear-pink-pants-in-winter/",
-   "views": 251
+   "views": 254
   },
   {
    "title": "The 5 Office Dress Codes You Need To Know",
    "url": "https://corporateincolorblog.com/the-5-dress-codes-you-need-to-know/",
-   "views": 82
+   "views": 83
   },
   {
    "title": "Three Ways to Style a Leopard Print Skirt for Work",
    "url": "https://corporateincolorblog.com/leopard-print-skirt-for-work/",
-   "views": 69
+   "views": 66
   },
   {
    "title": "Shop Our Instagram",
    "url": "https://www.corporateincolorblog.com/shop-our-style/",
-   "views": 58
+   "views": 56
   },
   {
    "title": "How to dress for a casual office, with style",
    "url": "https://corporateincolorblog.com/how-to-dress-for-a-casual-office/",
-   "views": 39
-  },
-  {
-   "title": "Blog Posts",
-   "url": "https://corporateincolorblog.com/the-blog/",
-   "views": 35
+   "views": 40
   },
   {
    "title": "Styling the Puff Sleeve Trend for Work",
@@ -451,13 +446,13 @@
    "views": 35
   },
   {
-   "title": "How to Style an Oversized Blazer for Work",
-   "url": "https://corporateincolorblog.com/how-to-style-an-oversized-blazer-for-work/",
-   "views": 31
+   "title": "Blog Posts",
+   "url": "https://corporateincolorblog.com/the-blog/",
+   "views": 34
   },
   {
-   "title": "How to Style a Pleated Skirt for Fall",
-   "url": "https://corporateincolorblog.com/how-to-style-a-pleated-skirt-for-fall/",
+   "title": "How to Style an Oversized Blazer for Work",
+   "url": "https://corporateincolorblog.com/how-to-style-an-oversized-blazer-for-work/",
    "views": 30
   },
   {
@@ -474,6 +469,11 @@
    "title": "Wide-Leg Pants You'll Love for Winter",
    "url": "https://corporateincolorblog.com/wide-leg-pants-youll-love-for-winter/",
    "views": 28
+  },
+  {
+   "title": "How to Style a Pleated Skirt for Fall",
+   "url": "https://corporateincolorblog.com/how-to-style-a-pleated-skirt-for-fall/",
+   "views": 27
   },
   {
    "title": "About US",
@@ -493,11 +493,11 @@
   {
    "title": "Accessorize for impact: 5 accessories that elevate your work look",
    "url": "https://corporateincolorblog.com/five-must-have-accessories-for-work/",
-   "views": 15
+   "views": 14
   },
   {
-   "title": "Capsule Wardrobe Staples Under $100",
-   "url": "https://corporateincolorblog.com/capsule-wardrobe-staples-under-100/",
+   "title": "How to look expensive on a budget",
+   "url": "https://corporateincolorblog.com/how-to-look-expensive-on-a-budget/",
    "views": 13
   },
   {
