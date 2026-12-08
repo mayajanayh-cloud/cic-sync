@@ -1,9 +1,8 @@
 {
- "asOf": "2026-12-06",
+ "asOf": "2026-12-07",
  "site": "corporateincolorblog.com",
- "start": "2025-11-02",
+ "start": "2025-11-03",
  "daily": [
-  46,
   24,
   56,
   60,
@@ -402,7 +401,8 @@
   40,
   13,
   30,
-  31
+  31,
+  20
  ],
  "top": [
   {
@@ -413,22 +413,22 @@
   {
    "title": "Corporate In Color\u2014Workwear and Career Advice",
    "url": "https://corporateincolorblog.com/",
-   "views": 374
+   "views": 375
   },
   {
    "title": "How to Style Pink Pants in Winter",
    "url": "https://corporateincolorblog.com/how-to-wear-pink-pants-in-winter/",
-   "views": 254
+   "views": 259
   },
   {
    "title": "The 5 Office Dress Codes You Need To Know",
    "url": "https://corporateincolorblog.com/the-5-dress-codes-you-need-to-know/",
-   "views": 83
+   "views": 84
   },
   {
    "title": "Three Ways to Style a Leopard Print Skirt for Work",
    "url": "https://corporateincolorblog.com/leopard-print-skirt-for-work/",
-   "views": 66
+   "views": 63
   },
   {
    "title": "Shop Our Instagram",
@@ -443,22 +443,17 @@
   {
    "title": "Styling the Puff Sleeve Trend for Work",
    "url": "https://corporateincolorblog.com/styling-the-puff-sleeve-trend-for-work/",
-   "views": 35
-  },
-  {
-   "title": "Blog Posts",
-   "url": "https://corporateincolorblog.com/the-blog/",
-   "views": 34
+   "views": 36
   },
   {
    "title": "How to Style an Oversized Blazer for Work",
    "url": "https://corporateincolorblog.com/how-to-style-an-oversized-blazer-for-work/",
-   "views": 30
+   "views": 31
   },
   {
-   "title": "The Ultimate Guide to Corporate Email Responses",
-   "url": "https://corporateincolorblog.com/guide-to-corporate-email-responses/",
-   "views": 29
+   "title": "Blog Posts",
+   "url": "https://corporateincolorblog.com/the-blog/",
+   "views": 31
   },
   {
    "title": "20 Leather Skirts and Dresses to Wear for Work and Weekend",
@@ -469,6 +464,11 @@
    "title": "Wide-Leg Pants You'll Love for Winter",
    "url": "https://corporateincolorblog.com/wide-leg-pants-youll-love-for-winter/",
    "views": 28
+  },
+  {
+   "title": "The Ultimate Guide to Corporate Email Responses",
+   "url": "https://corporateincolorblog.com/guide-to-corporate-email-responses/",
+   "views": 27
   },
   {
    "title": "How to Style a Pleated Skirt for Fall",
