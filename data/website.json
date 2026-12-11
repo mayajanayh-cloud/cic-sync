@@ -1,9 +1,8 @@
 {
- "asOf": "2026-12-09",
+ "asOf": "2026-12-10",
  "site": "corporateincolorblog.com",
- "start": "2025-11-05",
+ "start": "2025-11-06",
  "daily": [
-  60,
   40,
   31,
   30,
@@ -402,23 +401,24 @@
   31,
   20,
   27,
-  36
+  36,
+  16
  ],
  "top": [
   {
    "title": "Should You Wear Knee High Boots to Work?",
    "url": "https://corporateincolorblog.com/should-you-wear-knee-high-boots-to-work/",
-   "views": 697
+   "views": 698
   },
   {
    "title": "Corporate In Color\u2014Workwear and Career Advice",
    "url": "https://corporateincolorblog.com/",
-   "views": 380
+   "views": 383
   },
   {
    "title": "How to Style Pink Pants in Winter",
    "url": "https://corporateincolorblog.com/how-to-wear-pink-pants-in-winter/",
-   "views": 257
+   "views": 254
   },
   {
    "title": "The 5 Office Dress Codes You Need To Know",
@@ -433,7 +433,7 @@
   {
    "title": "Shop Our Instagram",
    "url": "https://www.corporateincolorblog.com/shop-our-style/",
-   "views": 49
+   "views": 48
   },
   {
    "title": "How to dress for a casual office, with style",
@@ -446,11 +446,6 @@
    "views": 36
   },
   {
-   "title": "20 Leather Skirts and Dresses to Wear for Work and Weekend",
-   "url": "https://corporateincolorblog.com/best-leather-skirts-and-dresses/",
-   "views": 30
-  },
-  {
    "title": "Wide-Leg Pants You'll Love for Winter",
    "url": "https://corporateincolorblog.com/wide-leg-pants-youll-love-for-winter/",
    "views": 30
@@ -461,9 +456,14 @@
    "views": 30
   },
   {
+   "title": "20 Leather Skirts and Dresses to Wear for Work and Weekend",
+   "url": "https://corporateincolorblog.com/best-leather-skirts-and-dresses/",
+   "views": 29
+  },
+  {
    "title": "How to Style an Oversized Blazer for Work",
    "url": "https://corporateincolorblog.com/how-to-style-an-oversized-blazer-for-work/",
-   "views": 29
+   "views": 28
   },
   {
    "title": "The Ultimate Guide to Corporate Email Responses",
@@ -501,8 +501,8 @@
    "views": 13
   },
   {
-   "title": "How to Style Leather Leggings for Work This Season",
-   "url": "https://corporateincolorblog.com/how-to-style-leather-leggings-for-work-this-season/",
+   "title": "Contact Us",
+   "url": "https://www.corporateincolorblog.com/about-cic/contact-us/",
    "views": 13
   }
  ],
