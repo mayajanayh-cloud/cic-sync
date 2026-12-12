@@ -1,12 +1,12 @@
 {
- "asOf": "2026-12-08",
+ "asOf": "2026-12-09",
  "site": "https://corporateincolorblog.com/",
  "days": 28,
  "queries": [
   {
    "query": "are knee high boots appropriate for work",
    "clicks": 7,
-   "impressions": 165,
+   "impressions": 162,
    "position": 2.4
   },
   {
@@ -18,44 +18,44 @@
   {
    "query": "are knee high boots work appropriate",
    "clicks": 3,
-   "impressions": 22,
-   "position": 2.2
+   "impressions": 23,
+   "position": 2.3
   },
   {
    "query": "how to wear knee boots",
    "clicks": 2,
-   "impressions": 44,
+   "impressions": 41,
    "position": 4.0
   },
   {
    "query": "are over the knee boots appropriate for work",
    "clicks": 2,
-   "impressions": 22,
+   "impressions": 23,
    "position": 4.1
   },
   {
    "query": "senreve bag",
    "clicks": 1,
-   "impressions": 697,
-   "position": 8.6
+   "impressions": 700,
+   "position": 8.5
   },
   {
    "query": "how to style knee high boots for work",
    "clicks": 1,
-   "impressions": 52,
-   "position": 10.0
+   "impressions": 54,
+   "position": 9.7
   },
   {
    "query": "can i wear knee high boots to work",
    "clicks": 1,
    "impressions": 35,
-   "position": 2.4
+   "position": 2.5
   },
   {
    "query": "can you wear pink in the winter",
    "clicks": 1,
-   "impressions": 30,
-   "position": 4.2
+   "impressions": 32,
+   "position": 4.0
   },
   {
    "query": "can you wear knee high boots to work",
@@ -66,8 +66,14 @@
   {
    "query": "how to style wide leg trousers for work",
    "clicks": 1,
-   "impressions": 21,
-   "position": 1.4
+   "impressions": 23,
+   "position": 1.7
+  },
+  {
+   "query": "how to style high boots",
+   "clicks": 1,
+   "impressions": 19,
+   "position": 1.0
   },
   {
    "query": "wearing boots to work",
@@ -76,16 +82,16 @@
    "position": 4.5
   },
   {
-   "query": "how to style high boots",
+   "query": "how to respond to an email",
    "clicks": 1,
    "impressions": 18,
-   "position": 1.0
+   "position": 11.4
   },
   {
    "query": "office outfits with knee high boots",
    "clicks": 1,
-   "impressions": 11,
-   "position": 3.8
+   "impressions": 10,
+   "position": 3.7
   },
   {
    "query": "business casual with knee high boots",
@@ -114,8 +120,8 @@
   {
    "query": "animal print skirt",
    "clicks": 0,
-   "impressions": 929,
-   "position": 10.8
+   "impressions": 954,
+   "position": 10.7
   },
   {
    "query": "4 days in iceland",
@@ -124,34 +130,28 @@
    "position": 28.3
   },
   {
-   "query": "are knee high boots business casual",
-   "clicks": 0,
-   "impressions": 53,
-   "position": 3.0
-  },
-  {
    "query": "animal print skirts",
    "clicks": 0,
    "impressions": 52,
    "position": 2.2
   },
   {
-   "query": "4 day trip to iceland",
+   "query": "are knee high boots business casual",
    "clicks": 0,
-   "impressions": 30,
-   "position": 56.4
+   "impressions": 52,
+   "position": 3.1
   },
   {
-   "query": "affordable sweater dresses for fall",
+   "query": "4 day trip to iceland",
    "clicks": 0,
-   "impressions": 26,
-   "position": 9.5
+   "impressions": 31,
+   "position": 56.6
   },
   {
    "query": "4 days 3 nights in iceland",
    "clicks": 0,
-   "impressions": 23,
-   "position": 29.4
+   "impressions": 26,
+   "position": 29.2
   }
  ]
 }
