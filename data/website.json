@@ -1,9 +1,8 @@
 {
- "asOf": "2026-12-19",
+ "asOf": "2026-12-20",
  "site": "corporateincolorblog.com",
- "start": "2025-11-15",
+ "start": "2025-11-16",
  "daily": [
-  30,
   39,
   34,
   38,
@@ -402,23 +401,24 @@
   39,
   30,
   10,
-  7
+  7,
+  10
  ],
  "top": [
   {
    "title": "Should You Wear Knee High Boots to Work?",
    "url": "https://corporateincolorblog.com/should-you-wear-knee-high-boots-to-work/",
-   "views": 681
+   "views": 682
   },
   {
    "title": "Corporate In Color\u2014Workwear and Career Advice",
    "url": "https://corporateincolorblog.com/",
-   "views": 411
+   "views": 405
   },
   {
    "title": "How to Style Pink Pants in Winter",
    "url": "https://corporateincolorblog.com/how-to-wear-pink-pants-in-winter/",
-   "views": 246
+   "views": 245
   },
   {
    "title": "The 5 Office Dress Codes You Need To Know",
@@ -428,7 +428,7 @@
   {
    "title": "Three Ways to Style a Leopard Print Skirt for Work",
    "url": "https://corporateincolorblog.com/leopard-print-skirt-for-work/",
-   "views": 52
+   "views": 50
   },
   {
    "title": "Shop Our Instagram",
@@ -448,17 +448,17 @@
   {
    "title": "20 Leather Skirts and Dresses to Wear for Work and Weekend",
    "url": "https://corporateincolorblog.com/best-leather-skirts-and-dresses/",
-   "views": 33
+   "views": 32
   },
   {
    "title": "Blog Posts",
    "url": "https://corporateincolorblog.com/the-blog/",
-   "views": 32
+   "views": 30
   },
   {
    "title": "How to Style an Oversized Blazer for Work",
    "url": "https://corporateincolorblog.com/how-to-style-an-oversized-blazer-for-work/",
-   "views": 28
+   "views": 29
   },
   {
    "title": "About US",
@@ -473,7 +473,7 @@
   {
    "title": "The Ultimate Guide to Corporate Email Responses",
    "url": "https://corporateincolorblog.com/guide-to-corporate-email-responses/",
-   "views": 24
+   "views": 23
   },
   {
    "title": "How to Layer A Sheath Dress for Work",
@@ -488,7 +488,7 @@
   {
    "title": "How to Style a Pleated Skirt for Fall",
    "url": "https://corporateincolorblog.com/how-to-style-a-pleated-skirt-for-fall/",
-   "views": 18
+   "views": 17
   },
   {
    "title": "How to Style Leather Leggings for Work This Season",
@@ -496,13 +496,13 @@
    "views": 15
   },
   {
-   "title": "Accessorize for impact: 5 accessories that elevate your work look",
-   "url": "https://corporateincolorblog.com/five-must-have-accessories-for-work/",
-   "views": 14
-  },
-  {
    "title": "Contact Us",
    "url": "https://www.corporateincolorblog.com/about-cic/contact-us/",
+   "views": 13
+  },
+  {
+   "title": "Accessorize for impact: 5 accessories that elevate your work look",
+   "url": "https://corporateincolorblog.com/five-must-have-accessories-for-work/",
    "views": 13
   }
  ],
