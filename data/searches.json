@@ -1,31 +1,31 @@
 {
- "asOf": "2026-12-18",
+ "asOf": "2026-12-19",
  "site": "https://corporateincolorblog.com/",
  "days": 28,
  "queries": [
   {
    "query": "are knee high boots appropriate for work",
    "clicks": 6,
-   "impressions": 193,
+   "impressions": 190,
    "position": 2.5
   },
   {
    "query": "corporate in color",
    "clicks": 4,
-   "impressions": 7,
-   "position": 1.3
+   "impressions": 8,
+   "position": 1.2
   },
   {
    "query": "are knee high boots work appropriate",
    "clicks": 3,
-   "impressions": 24,
-   "position": 2.2
+   "impressions": 23,
+   "position": 2.3
   },
   {
    "query": "can you wear pink in the winter",
    "clicks": 1,
-   "impressions": 43,
-   "position": 4.0
+   "impressions": 45,
+   "position": 3.8
   },
   {
    "query": "how to wear knee boots",
@@ -36,13 +36,13 @@
   {
    "query": "knee high boots for work",
    "clicks": 1,
-   "impressions": 39,
+   "impressions": 36,
    "position": 5.5
   },
   {
    "query": "can i wear knee high boots to work",
    "clicks": 1,
-   "impressions": 32,
+   "impressions": 33,
    "position": 2.4
   },
   {
@@ -54,7 +54,7 @@
   {
    "query": "can you wear knee high boots to work",
    "clicks": 1,
-   "impressions": 21,
+   "impressions": 19,
    "position": 2.1
   },
   {
@@ -66,7 +66,7 @@
   {
    "query": "how to style high boots",
    "clicks": 1,
-   "impressions": 18,
+   "impressions": 17,
    "position": 1.0
   },
   {
@@ -84,26 +84,26 @@
   {
    "query": "animal print skirt",
    "clicks": 0,
-   "impressions": 1052,
-   "position": 8.8
-  },
-  {
-   "query": "4 days in iceland",
-   "clicks": 0,
-   "impressions": 60,
-   "position": 29.9
+   "impressions": 1057,
+   "position": 8.5
   },
   {
    "query": "animal print skirts",
    "clicks": 0,
-   "impressions": 59,
+   "impressions": 60,
    "position": 2.2
+  },
+  {
+   "query": "4 days in iceland",
+   "clicks": 0,
+   "impressions": 56,
+   "position": 31.0
   },
   {
    "query": "are knee high boots business casual",
    "clicks": 0,
-   "impressions": 35,
-   "position": 2.8
+   "impressions": 37,
+   "position": 2.9
   },
   {
    "query": "4 day trip to iceland",
