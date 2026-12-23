@@ -1,12 +1,12 @@
 {
- "asOf": "2026-12-19",
+ "asOf": "2026-12-20",
  "site": "https://corporateincolorblog.com/",
  "days": 28,
  "queries": [
   {
    "query": "are knee high boots appropriate for work",
-   "clicks": 6,
-   "impressions": 190,
+   "clicks": 5,
+   "impressions": 189,
    "position": 2.5
   },
   {
@@ -18,14 +18,20 @@
   {
    "query": "are knee high boots work appropriate",
    "clicks": 3,
-   "impressions": 23,
-   "position": 2.3
+   "impressions": 22,
+   "position": 2.4
+  },
+  {
+   "query": "knee high boots work outfit",
+   "clicks": 1,
+   "impressions": 50,
+   "position": 5.2
   },
   {
    "query": "can you wear pink in the winter",
    "clicks": 1,
-   "impressions": 45,
-   "position": 3.8
+   "impressions": 49,
+   "position": 4.5
   },
   {
    "query": "how to wear knee boots",
@@ -34,16 +40,16 @@
    "position": 5.0
   },
   {
-   "query": "knee high boots for work",
-   "clicks": 1,
-   "impressions": 36,
-   "position": 5.5
-  },
-  {
    "query": "can i wear knee high boots to work",
    "clicks": 1,
    "impressions": 33,
    "position": 2.4
+  },
+  {
+   "query": "knee high boots for work",
+   "clicks": 1,
+   "impressions": 33,
+   "position": 5.7
   },
   {
    "query": "wearing boots to work",
@@ -66,8 +72,14 @@
   {
    "query": "how to style high boots",
    "clicks": 1,
-   "impressions": 17,
+   "impressions": 16,
    "position": 1.0
+  },
+  {
+   "query": "leather dresses and skirts",
+   "clicks": 1,
+   "impressions": 10,
+   "position": 8.0
   },
   {
    "query": "office outfits with knee high boots",
@@ -84,43 +96,43 @@
   {
    "query": "animal print skirt",
    "clicks": 0,
-   "impressions": 1057,
-   "position": 8.5
+   "impressions": 1075,
+   "position": 8.1
   },
   {
    "query": "animal print skirts",
    "clicks": 0,
-   "impressions": 60,
-   "position": 2.2
+   "impressions": 66,
+   "position": 2.1
   },
   {
    "query": "4 days in iceland",
    "clicks": 0,
-   "impressions": 56,
-   "position": 31.0
+   "impressions": 51,
+   "position": 30.6
   },
   {
    "query": "are knee high boots business casual",
    "clicks": 0,
-   "impressions": 37,
-   "position": 2.9
+   "impressions": 34,
+   "position": 2.8
   },
   {
    "query": "4 day trip to iceland",
    "clicks": 0,
-   "impressions": 30,
-   "position": 58.0
+   "impressions": 32,
+   "position": 59.2
   },
   {
    "query": "are leather dresses in style 2022",
    "clicks": 0,
-   "impressions": 27,
-   "position": 7.3
+   "impressions": 29,
+   "position": 7.1
   },
   {
    "query": "affordable sweater dresses for fall",
    "clicks": 0,
-   "impressions": 23,
+   "impressions": 22,
    "position": 9.3
   },
   {
@@ -136,22 +148,10 @@
    "position": 28.1
   },
   {
-   "query": "are knee high boots comfortable",
-   "clicks": 0,
-   "impressions": 17,
-   "position": 8.8
-  },
-  {
    "query": "animal.print skirt",
    "clicks": 0,
-   "impressions": 16,
-   "position": 1.2
-  },
-  {
-   "query": "are boots professional",
-   "clicks": 0,
-   "impressions": 14,
-   "position": 8.3
+   "impressions": 18,
+   "position": 1.3
   }
  ]
 }
