@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-23",
+ "asOf": "2026-12-24",
  "username": "corporateincolor",
  "followers": [
   [
@@ -73,40 +73,44 @@
   [
    "2026-12-23",
    25169
+  ],
+  [
+   "2026-12-24",
+   25170
   ]
  ],
  "views": [
   [
-   "2026-11-04",
-   15227
+   "2026-11-05",
+   15444
   ],
   [
-   "2026-11-11",
-   10340
+   "2026-11-12",
+   10833
   ],
   [
-   "2026-11-18",
-   11649
+   "2026-11-19",
+   10417
   ],
   [
-   "2026-11-25",
-   4145
+   "2026-11-26",
+   5566
   ],
   [
-   "2026-12-02",
-   10945
+   "2026-12-03",
+   10299
   ],
   [
-   "2026-12-09",
-   10726
+   "2026-12-10",
+   19052
   ],
   [
-   "2026-12-16",
-   24107
+   "2026-12-17",
+   15341
   ],
   [
-   "2026-12-23",
-   8851
+   "2026-12-24",
+   8465
   ]
  ],
  "posts": [
@@ -117,7 +121,7 @@
    "date": "2026-12-17",
    "ts": "2026-12-17T15:43:06+0000",
    "caption": "HOT TAKE: The personality hire is more important than you think.  They have the soft skills that everyone values, but no one can teach.  What are your thoughts?  Welcome to Per My Last Latte\u2014the serie",
-   "views": 701,
+   "views": 713,
    "likes": 26,
    "comments": 15,
    "shares": 0,
@@ -149,7 +153,7 @@
    "date": "2026-12-17",
    "ts": "2026-12-17T07:49:01+0000",
    "caption": "HOT TAKE: The personality hire is more important than you think.  They have the soft skills that everyone values, but no one can teach.  What do you think?  #careerchat #corporatemillennial #careertip",
-   "views": 1250,
+   "views": 1251,
    "likes": 23,
    "comments": 0,
    "shares": 1,
@@ -165,8 +169,8 @@
    "date": "2026-12-12",
    "ts": "2026-12-12T13:57:20+0000",
    "caption": "Todd you have on jorts\u2026 #smartcasual #officeoutfit #styleforwork #9to5style",
-   "views": 5599,
-   "likes": 288,
+   "views": 5619,
+   "likes": 290,
    "comments": 12,
    "shares": 9,
    "saves": 43,
@@ -181,7 +185,7 @@
    "date": "2026-12-09",
    "ts": "2026-12-09T23:27:07+0000",
    "caption": "All you need is five minutes with a French hair pin and your hair is office-ready.   Here are three styles that are so easy, you can perfectly execute them before your morning coffee kicks in.  Commen",
-   "views": 8728,
+   "views": 8738,
    "likes": 175,
    "comments": 16,
    "shares": 8,
@@ -341,7 +345,7 @@
    "date": "2026-10-19",
    "ts": "2026-10-19T21:40:24+0000",
    "caption": "You need these email scripts in your auto-replies.  How many times have you typed an email response in frustration, only to delete the whole thing before you hit send because your response wasn't quit",
-   "views": 11295,
+   "views": 11296,
    "likes": 399,
    "comments": 10,
    "shares": 66,
@@ -405,11 +409,11 @@
    "date": "2026-10-09",
    "ts": "2026-10-09T12:48:57+0000",
    "caption": "Best Dressed, never underdressed! #corporatestyle #9to5style #officeoutfit #workwearinspo",
-   "views": 55312,
-   "likes": 2585,
+   "views": 55336,
+   "likes": 2587,
    "comments": 53,
    "shares": 290,
-   "saves": 660,
+   "saves": 663,
    "follows": null,
    "link": "https://www.instagram.com/reel/DeRimJ7CFKY/",
    "image": ""
@@ -773,7 +777,7 @@
    "date": "2026-08-18",
    "ts": "2026-08-18T15:33:16+0000",
    "caption": "If you\u2019re ready to take your office wear to the next level these brands will get you there! This is for my strictly corporate girls who need to be refined, graceful, and elegant. Think your Jessica Pe",
-   "views": 2355,
+   "views": 2356,
    "likes": 71,
    "comments": 6,
    "shares": 4,
@@ -913,10 +917,6 @@
  ],
  "newFollowers": [
   [
-   "2026-11-25",
-   4
-  ],
-  [
    "2026-11-26",
    4
   ],
@@ -1022,6 +1022,10 @@
   ],
   [
    "2026-12-22",
+   4
+  ],
+  [
+   "2026-12-23",
    0
   ]
  ]
