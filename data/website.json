@@ -1,9 +1,8 @@
 {
- "asOf": "2026-12-23",
+ "asOf": "2026-12-24",
  "site": "corporateincolorblog.com",
- "start": "2025-11-19",
+ "start": "2025-11-20",
  "daily": [
-  44,
   24,
   34,
   23,
@@ -402,18 +401,19 @@
   10,
   11,
   12,
-  9
+  9,
+  13
  ],
  "top": [
   {
    "title": "Should You Wear Knee High Boots to Work?",
    "url": "https://corporateincolorblog.com/should-you-wear-knee-high-boots-to-work/",
-   "views": 671
+   "views": 669
   },
   {
    "title": "Corporate In Color\u2014Workwear and Career Advice",
    "url": "https://corporateincolorblog.com/",
-   "views": 390
+   "views": 391
   },
   {
    "title": "How to Style Pink Pants in Winter",
@@ -428,7 +428,7 @@
   {
    "title": "Three Ways to Style a Leopard Print Skirt for Work",
    "url": "https://corporateincolorblog.com/leopard-print-skirt-for-work/",
-   "views": 51
+   "views": 49
   },
   {
    "title": "Shop Our Instagram",
@@ -448,16 +448,16 @@
   {
    "title": "Styling the Puff Sleeve Trend for Work",
    "url": "https://corporateincolorblog.com/styling-the-puff-sleeve-trend-for-work/",
-   "views": 31
-  },
-  {
-   "title": "How to Style an Oversized Blazer for Work",
-   "url": "https://corporateincolorblog.com/how-to-style-an-oversized-blazer-for-work/",
-   "views": 28
+   "views": 30
   },
   {
    "title": "Blog Posts",
    "url": "https://corporateincolorblog.com/the-blog/",
+   "views": 28
+  },
+  {
+   "title": "How to Style an Oversized Blazer for Work",
+   "url": "https://corporateincolorblog.com/how-to-style-an-oversized-blazer-for-work/",
    "views": 28
   },
   {
