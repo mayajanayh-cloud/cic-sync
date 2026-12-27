@@ -1,12 +1,12 @@
 {
- "asOf": "2026-12-23",
+ "asOf": "2026-12-24",
  "site": "https://corporateincolorblog.com/",
  "days": 28,
  "queries": [
   {
    "query": "are knee high boots appropriate for work",
    "clicks": 6,
-   "impressions": 194,
+   "impressions": 191,
    "position": 2.4
   },
   {
@@ -24,20 +24,20 @@
   {
    "query": "knee high boots work outfit",
    "clicks": 1,
-   "impressions": 50,
-   "position": 5.2
+   "impressions": 48,
+   "position": 5.1
   },
   {
    "query": "wearing boots to work",
    "clicks": 1,
-   "impressions": 36,
-   "position": 5.1
+   "impressions": 35,
+   "position": 5.3
   },
   {
    "query": "knee high boots for work",
    "clicks": 1,
-   "impressions": 30,
-   "position": 5.7
+   "impressions": 28,
+   "position": 5.5
   },
   {
    "query": "how to respond to an email",
@@ -54,7 +54,7 @@
   {
    "query": "how to style high boots",
    "clicks": 1,
-   "impressions": 13,
+   "impressions": 12,
    "position": 1.0
   },
   {
@@ -70,6 +70,12 @@
    "position": 3.6
   },
   {
+   "query": "how to style wide leg jeans",
+   "clicks": 1,
+   "impressions": 5,
+   "position": 2.4
+  },
+  {
    "query": "business casual with knee high boots",
    "clicks": 1,
    "impressions": 4,
@@ -78,38 +84,38 @@
   {
    "query": "animal print skirt",
    "clicks": 0,
-   "impressions": 1110,
-   "position": 7.4
+   "impressions": 1064,
+   "position": 7.3
   },
   {
    "query": "animal print skirts",
    "clicks": 0,
-   "impressions": 77,
-   "position": 2.1
+   "impressions": 72,
+   "position": 2.2
   },
   {
    "query": "4 days in iceland",
    "clicks": 0,
-   "impressions": 36,
-   "position": 34.5
+   "impressions": 34,
+   "position": 35.6
   },
   {
    "query": "are knee high boots business casual",
    "clicks": 0,
-   "impressions": 35,
-   "position": 2.9
-  },
-  {
-   "query": "4 day trip to iceland",
-   "clicks": 0,
-   "impressions": 28,
-   "position": 59.7
+   "impressions": 34,
+   "position": 3.0
   },
   {
    "query": "are leather dresses in style 2022",
    "clicks": 0,
-   "impressions": 27,
-   "position": 6.9
+   "impressions": 28,
+   "position": 6.8
+  },
+  {
+   "query": "4 day trip to iceland",
+   "clicks": 0,
+   "impressions": 25,
+   "position": 57.5
   },
   {
    "query": "4 days 3 nights in iceland",
@@ -132,26 +138,20 @@
   {
    "query": "affordable sweater dresses for fall",
    "clicks": 0,
-   "impressions": 19,
-   "position": 9.7
+   "impressions": 18,
+   "position": 10.1
   },
   {
    "query": "are knee high boots comfortable",
    "clicks": 0,
-   "impressions": 16,
-   "position": 8.6
+   "impressions": 15,
+   "position": 9.1
   },
   {
    "query": "are boots professional",
    "clicks": 0,
    "impressions": 14,
    "position": 8.3
-  },
-  {
-   "query": "are over the knee boots appropriate for work",
-   "clicks": 0,
-   "impressions": 13,
-   "position": 5.8
   }
  ]
 }
