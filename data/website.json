@@ -1,9 +1,8 @@
 {
- "asOf": "2026-12-27",
+ "asOf": "2026-12-28",
  "site": "corporateincolorblog.com",
- "start": "2025-11-23",
+ "start": "2025-11-24",
  "daily": [
-  43,
   78,
   28,
   33,
@@ -402,38 +401,34 @@
   13,
   9,
   14,
-  18
+  18,
+  5
  ],
  "top": [
   {
    "title": "Should You Wear Knee High Boots to Work?",
    "url": "https://corporateincolorblog.com/should-you-wear-knee-high-boots-to-work/",
-   "views": 664
+   "views": 658
   },
   {
    "title": "Corporate In Color\u2014Workwear and Career Advice",
    "url": "https://corporateincolorblog.com/",
-   "views": 383
+   "views": 380
   },
   {
    "title": "How to Style Pink Pants in Winter",
    "url": "https://corporateincolorblog.com/how-to-wear-pink-pants-in-winter/",
-   "views": 235
+   "views": 234
   },
   {
    "title": "The 5 Office Dress Codes You Need To Know",
    "url": "https://corporateincolorblog.com/the-5-dress-codes-you-need-to-know/",
-   "views": 77
-  },
-  {
-   "title": "Shop Our Instagram",
-   "url": "https://www.corporateincolorblog.com/shop-our-style/",
-   "views": 45
+   "views": 76
   },
   {
    "title": "Three Ways to Style a Leopard Print Skirt for Work",
    "url": "https://corporateincolorblog.com/leopard-print-skirt-for-work/",
-   "views": 44
+   "views": 45
   },
   {
    "title": "How to dress for a casual office, with style",
@@ -441,14 +436,9 @@
    "views": 44
   },
   {
-   "title": "20 Leather Skirts and Dresses to Wear for Work and Weekend",
-   "url": "https://corporateincolorblog.com/best-leather-skirts-and-dresses/",
-   "views": 30
-  },
-  {
-   "title": "How to Style an Oversized Blazer for Work",
-   "url": "https://corporateincolorblog.com/how-to-style-an-oversized-blazer-for-work/",
-   "views": 30
+   "title": "Shop Our Instagram",
+   "url": "https://www.corporateincolorblog.com/shop-our-style/",
+   "views": 41
   },
   {
    "title": "Styling the Puff Sleeve Trend for Work",
@@ -456,9 +446,19 @@
    "views": 30
   },
   {
+   "title": "How to Style an Oversized Blazer for Work",
+   "url": "https://corporateincolorblog.com/how-to-style-an-oversized-blazer-for-work/",
+   "views": 29
+  },
+  {
+   "title": "20 Leather Skirts and Dresses to Wear for Work and Weekend",
+   "url": "https://corporateincolorblog.com/best-leather-skirts-and-dresses/",
+   "views": 29
+  },
+  {
    "title": "Blog Posts",
    "url": "https://corporateincolorblog.com/the-blog/",
-   "views": 27
+   "views": 26
   },
   {
    "title": "About US",
@@ -473,7 +473,7 @@
   {
    "title": "The Ultimate Guide to Corporate Email Responses",
    "url": "https://corporateincolorblog.com/guide-to-corporate-email-responses/",
-   "views": 22
+   "views": 21
   },
   {
    "title": "How to Layer A Sheath Dress for Work",
@@ -496,14 +496,14 @@
    "views": 15
   },
   {
-   "title": "Accessorize for impact: 5 accessories that elevate your work look",
-   "url": "https://corporateincolorblog.com/five-must-have-accessories-for-work/",
-   "views": 14
-  },
-  {
    "title": "How to look expensive on a budget",
    "url": "https://corporateincolorblog.com/how-to-look-expensive-on-a-budget/",
    "views": 13
+  },
+  {
+   "title": "Contact Us",
+   "url": "https://www.corporateincolorblog.com/about-cic/contact-us/",
+   "views": 12
   }
  ],
  "searches": [],
