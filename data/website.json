@@ -1,9 +1,8 @@
 {
- "asOf": "2026-12-31",
+ "asOf": "2027-01-01",
  "site": "corporateincolorblog.com",
- "start": "2025-11-27",
+ "start": "2025-11-28",
  "daily": [
-  35,
   17,
   22,
   53,
@@ -402,28 +401,29 @@
   5,
   12,
   6,
-  32
+  32,
+  12
  ],
  "top": [
   {
    "title": "Should You Wear Knee High Boots to Work?",
    "url": "https://corporateincolorblog.com/should-you-wear-knee-high-boots-to-work/",
-   "views": 644
+   "views": 646
   },
   {
    "title": "Corporate In Color\u2014Workwear and Career Advice",
    "url": "https://corporateincolorblog.com/",
-   "views": 394
+   "views": 389
   },
   {
    "title": "How to Style Pink Pants in Winter",
    "url": "https://corporateincolorblog.com/how-to-wear-pink-pants-in-winter/",
-   "views": 229
+   "views": 230
   },
   {
    "title": "The 5 Office Dress Codes You Need To Know",
    "url": "https://corporateincolorblog.com/the-5-dress-codes-you-need-to-know/",
-   "views": 70
+   "views": 71
   },
   {
    "title": "How to dress for a casual office, with style",
@@ -501,8 +501,8 @@
    "views": 15
   },
   {
-   "title": "How to look expensive on a budget",
-   "url": "https://corporateincolorblog.com/how-to-look-expensive-on-a-budget/",
+   "title": "Accessorize for impact: 5 accessories that elevate your work look",
+   "url": "https://corporateincolorblog.com/five-must-have-accessories-for-work/",
    "views": 13
   }
  ],
