@@ -1,25 +1,19 @@
 {
- "asOf": "2026-12-29",
+ "asOf": "2026-12-30",
  "site": "https://corporateincolorblog.com/",
  "days": 28,
  "queries": [
   {
    "query": "are knee high boots appropriate for work",
    "clicks": 4,
-   "impressions": 173,
+   "impressions": 164,
    "position": 2.5
   },
   {
    "query": "are knee high boots work appropriate",
    "clicks": 3,
-   "impressions": 18,
+   "impressions": 17,
    "position": 2.6
-  },
-  {
-   "query": "can you wear knee high boots to work",
-   "clicks": 2,
-   "impressions": 11,
-   "position": 1.7
   },
   {
    "query": "corporate in color",
@@ -30,26 +24,32 @@
   {
    "query": "knee high boots work outfit",
    "clicks": 1,
-   "impressions": 39,
+   "impressions": 37,
    "position": 4.9
   },
   {
    "query": "knee high boots for work",
    "clicks": 1,
-   "impressions": 28,
-   "position": 4.8
+   "impressions": 26,
+   "position": 4.7
   },
   {
-   "query": "how to respond to an email",
+   "query": "can you wear knee high boots to work",
    "clicks": 1,
-   "impressions": 7,
-   "position": 10.0
+   "impressions": 10,
+   "position": 1.8
   },
   {
    "query": "leather dresses and skirts",
    "clicks": 1,
-   "impressions": 7,
-   "position": 6.7
+   "impressions": 9,
+   "position": 8.0
+  },
+  {
+   "query": "how to respond to an email",
+   "clicks": 1,
+   "impressions": 6,
+   "position": 9.8
   },
   {
    "query": "how to style wide leg jeans",
@@ -66,44 +66,50 @@
   {
    "query": "animal print skirt",
    "clicks": 0,
-   "impressions": 732,
-   "position": 8.0
+   "impressions": 710,
+   "position": 8.1
   },
   {
    "query": "animal print skirts",
    "clicks": 0,
-   "impressions": 33,
+   "impressions": 34,
    "position": 1.9
   },
   {
    "query": "are knee high boots business casual",
    "clicks": 0,
-   "impressions": 32,
-   "position": 2.9
-  },
-  {
-   "query": "4 days in iceland",
-   "clicks": 0,
-   "impressions": 24,
-   "position": 36.7
+   "impressions": 29,
+   "position": 2.8
   },
   {
    "query": "are leather dresses in style 2022",
    "clicks": 0,
-   "impressions": 23,
-   "position": 6.5
+   "impressions": 21,
+   "position": 6.3
   },
   {
    "query": "4 day trip to iceland",
    "clicks": 0,
-   "impressions": 21,
-   "position": 58.4
+   "impressions": 20,
+   "position": 60.2
+  },
+  {
+   "query": "4 days in iceland",
+   "clicks": 0,
+   "impressions": 19,
+   "position": 33.8
   },
   {
    "query": "are knee high boots professional",
    "clicks": 0,
-   "impressions": 19,
+   "impressions": 16,
    "position": 2.6
+  },
+  {
+   "query": "are over the knee boots appropriate for work",
+   "clicks": 0,
+   "impressions": 13,
+   "position": 3.2
   },
   {
    "query": "affordable sweater dresses for fall",
@@ -118,28 +124,22 @@
    "position": 1.5
   },
   {
-   "query": "are boots professional",
-   "clicks": 0,
-   "impressions": 12,
-   "position": 9.2
-  },
-  {
    "query": "are knee high boots comfortable",
    "clicks": 0,
    "impressions": 12,
    "position": 9.0
   },
   {
-   "query": "are over the knee boots appropriate for work",
+   "query": "are boots professional",
    "clicks": 0,
-   "impressions": 12,
-   "position": 3.3
+   "impressions": 11,
+   "position": 9.4
   },
   {
    "query": "4 days 3 nights in iceland",
    "clicks": 0,
-   "impressions": 10,
-   "position": 26.7
+   "impressions": 9,
+   "position": 26.6
   },
   {
    "query": "4 days in iceland august",
@@ -148,10 +148,10 @@
    "position": 21.2
   },
   {
-   "query": "0ffice boots",
+   "query": "affordable sweater dresses",
    "clicks": 0,
    "impressions": 8,
-   "position": 18.0
+   "position": 11.4
   }
  ]
 }
